@@ -1,0 +1,1131 @@
+@font-face {
+    font-family: Reckless;
+    src: url('./fonts/RecklessCondensedS-TRIAL-Book.woff');
+}
+
+@font-face {
+    font-family: Roboto;
+    src: url('./fonts/RobotoMono-Regular.ttf');
+}
+
+@font-face {
+    font-family: Figtree;
+    src: url('./fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2');
+}
+
+@font-face {
+    font-family: Midnight;
+    src: url('./fonts/midnight-sans-rd-12-medium-trial.otf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #FBF9EB;
+    position: relative;
+}
+
+header {
+    padding: 1rem;
+}
+nav {
+    width: 100%; 
+    background-color: #FFFEFB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-family: Reckless;
+    padding: 0.9rem 1rem;
+    border: 1px solid black;
+    border-radius: 1rem;
+
+    /* position: sticky;
+    top: 0;
+    left: 0; */
+}
+
+nav i{
+    font-size: 2.2rem; 
+    width: 33%; 
+}
+nav .nav-part-1 {
+    
+    display: none;
+}
+.nav-part-1 h3 {
+    font-weight: 300;
+}
+
+nav .nav-part-2 {
+    width: 33%;
+    height: auto;
+}
+
+.nav-part-2 img {
+    width: 100%;
+    object-fit: cover;
+}
+
+nav .nav-part-3 {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: end;
+
+    width: 33%;
+    font-size: 0.7rem;
+}
+.nav-part-3 h3 {
+    display: none;
+    font-family: Roboto;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+#section-1 {
+    width: 100%;
+    height: 94vh;
+    /* background: url('https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=2250.0'); */
+    background: url('https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=1125.0');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+}
+
+#section-1 .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2.4rem 1.4rem;
+    text-align: center;
+}
+
+#section-1 .content h1 {
+    font-family: Reckless;
+    font-size: clamp(3.2rem, 4vw, 5rem);
+    font-weight: 300;
+    color: white;
+}
+#section-1 .content p {
+    font-size: clamp(1rem, 1vw, 1.1rem);
+    font-family: Figtree;
+    /* font-weight: 500; */
+    color: white;
+    /* max-width: 30vw; */
+}
+#section-1 .content button {
+    max-width: 100%;
+    padding: 0.9rem 3rem;
+    border: none;
+    border-radius: 2rem;
+    color: white;
+    background-color: #2A2857;
+    font-family: Figtree;
+    font-size: clamp(1rem,1.2vw,1.2rem);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#section-1 .content button:hover {
+    background-color: white;
+    color: black;
+    outline: 1px solid black;
+}
+
+#section-2 {
+    width: 100%;
+    /* height: 100vh; */
+    padding: 5rem 1.5rem;
+    border-bottom: 2px solid black;
+}
+
+#section-2 .section2-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section2-text h1 {
+    width: 95%;
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 5rem);
+    font-family: Reckless;
+    font-weight: 300;
+}
+
+.btn-1 {
+    margin-top: 4rem;
+    text-transform: uppercase;
+    font-family: Midnight;
+    font-weight: 600;
+    font-size: 2.3rem;
+    padding: 0.3rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+    background-color: #DAAEEA;
+    letter-spacing: 1px;
+
+    transform: rotate(-5deg);
+}
+
+
+#section-2 .card-container {
+    width: 100%;
+    padding: 2rem 0;
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+}
+
+.card-container::-webkit-scrollbar {
+    display: none;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 1rem;
+    width: 80%;
+}
+.card-top {
+    width: 100%;
+    height: 55vh;
+    background-color: #C1EE91;
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    position: relative;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.card-top img{
+    position: absolute;
+    object-fit: cover;
+    width: 90%;
+    height: 80%;
+    margin: auto;
+    transition: all 0.3s ease;
+}
+.card-top .card-top-text {
+    display: flex;
+    justify-content: space-between;
+}
+.card-top-text button {
+    text-transform: uppercase;
+    font-family: Midnight;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    padding: 0.1rem 0.3rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+}
+.card-top-text span {
+    font-family: Figtree;
+}
+.card-btm-text {
+    display: flex;
+    justify-content: end;
+}
+.card-btm-text button {
+    display: flex;
+    flex-direction: column;
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.4rem;
+    background-color: white;
+    border: 1px solid black;
+}
+.card-btm-text button i{
+    font-size: 1rem;
+}
+.card-btm-text button span {
+    font-family: Figtree;
+}
+
+.card-top:hover img{
+    transform: scale(1.1);
+}
+
+.card-btm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+.card-btm h1 {
+    font-family: Reckless;
+    font-size: 1.6rem;
+    font-weight: 300;
+}
+.card-btm h3 {
+    font-family: Figtree;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+.card-btm p{
+    font-size: 0.9rem;
+    font-family: Figtree;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
+.btn-container{
+    padding: 3rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btm-btn {
+    max-width: 100%;
+    padding: 0.9rem 3rem;
+    border: none;
+    border-radius: 2rem;
+    color: white;
+    background-color: #2A2857;
+    font-family: Figtree;
+    font-size: clamp(1rem,1.2vw,1.2rem);
+    cursor: pointer;
+    transform: all 0.3s ease;
+}
+.btm-btn:hover {
+    background: white;
+    color: black;
+    outline: 1px solid black;
+}
+
+#section-3 {
+    padding: 0 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    margin-bottom: 4rem;
+}
+#section-3 .btn-1 {
+    width: fit-content;
+    border: 1px solid black;
+    background-color: #FF7F31;
+}
+.section3-text h1{
+    width: 95%;
+    font-size: clamp(2rem, 4vw, 5rem);
+    font-family: Reckless;
+    font-weight: 300;
+}
+
+#section-3 input{
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    padding: 1.5rem 2rem;
+    background: none;
+    border-radius: 0.8rem;
+    border: 1px solid black;
+    font-size: 1.8rem;
+    font-family: Reckless;
+}
+#section-3 p{
+    text-transform: uppercase;
+    font-family: Figtree;
+    font-size: 0.9rem;
+}
+#section-3 .categories{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 95%;
+}
+.categories .category-box {
+    background-color: #DAEAFF;
+    padding: 0.4rem 1rem;
+    font-size: 2rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+    font-family: Reckless;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.category-box:hover {
+    background: rgb(142, 205, 230);;
+}
+
+#section-4 {
+    width: 100%;
+    background-image: url('https://www.twoleavestea.com/cdn/shop/files/adam-vradenburg-_gu7E90QChU-unsplash_1_1.webp?v=1771592855&width=900');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 1.5rem;
+}
+#section-4 .btn-1 {
+    width: fit-content;
+    margin-top: 7rem;
+    text-transform: uppercase;
+    font-family: Midnight;
+    font-weight: 600;
+    font-size: 2.3rem;
+    padding: 0.3rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+    background-color: #A2C9FC;
+}
+#section-4 .title {
+    margin: auto;
+    padding-top: 6rem;
+    text-transform: uppercase;
+    font-family: Midnight;
+    font-size: 6rem;
+    line-height: 5rem;
+}
+.section4-text {
+    margin: 0 auto;
+}
+.section4-text h1{
+    padding: 10rem 0;
+    width: 95%;
+    font-size: clamp(2rem, 3.6vw, 6rem);
+    font-family: Reckless;
+    font-weight: 300;
+}
+
+.icon-container {
+    display: flex;
+    justify-content: center;
+    gap: clamp(1.8rem, 8vw, 10rem);
+    padding-bottom: 6rem;
+}
+.icon {
+    width: 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.icon img {
+    width: 100%;
+}
+.icon p{
+    text-transform: uppercase;
+    font-family: Roboto;
+    font-size: 0.9rem;
+    line-height: 1.1;
+}
+#section-4 button {
+    margin-bottom: 4rem;
+    width: 100%;
+    padding: 0.9rem 3rem;
+    border: none;
+    border-radius: 2rem;
+    color: black;
+    background-color: white;
+    font-family: Figtree;
+    font-size: clamp(1rem, 1.2vw, 1.2rem);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#section-4 button:hover {
+    background-color: #2A2857;
+    color: white;
+}
+
+#section-5 {
+    padding: 0 1.5rem;
+}
+#section-5 .btn-1 {
+    background-color: #73BC25;
+}
+
+.section5-text h1{
+    margin-top: 2rem;
+    width: 95%;
+    font-size: clamp(2rem, 3.6vw, 6rem);
+    font-family: Reckless;
+    font-weight: 300;
+}
+
+#section-5 .card-container-2 {
+    width: 100%;
+    padding: 4rem 0;
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+}
+.card-container-2::-webkit-scrollbar{
+    display: none;
+}
+#section-5 .card2 {
+    flex-shrink: 0;
+    width: 20rem;
+    background-color: #F5AF8A;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card2-top {
+    height: 70%;
+    text-align: center;
+    padding: 0 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+.card2-top h1 {
+    font-family: Reckless;
+    font-weight: 300;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+.card2-top p{
+    opacity: 0.7;
+    font-family: Figtree;
+    font-size: 0.9rem;
+}
+.card2-btm {
+    padding: 1rem;
+}
+.card2-btm .card-btm-card {
+    display: flex;
+    align-items: center;
+    background-color: #EA6D44;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+}
+.card2-btm .image {
+    border-right: 1px solid black;
+    display: flex;
+    justify-content: center;
+    padding: 1rem 0rem;
+}
+.card2-btm img {
+    width: 70%;
+    height: auto;
+}
+.btm-card-info {
+    padding: 0rem 0.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+.btm-card-info h1 {
+    /* width: 50%; */
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 300;
+    font-family: Roboto;
+    color: white;
+}
+.btm-card-info button {
+    padding: 0.8rem;
+    border-radius: 1.5rem;
+    border: 1px solid black;
+    font-size: 1.1rem;
+    font-family: Figtree;
+    cursor: pointer;
+    transform: all 0.3s ease;
+}
+.btm-card-info button:hover {
+    scale: 0.9;
+}
+
+#section-6 {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+#section-6 img {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    object-position: center;
+}
+#section-6 div {
+    height: 40%;
+    background-color: #2A2857;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1rem 2rem;
+}
+#section-6 div h1 {
+    text-align: center;
+    font-size: clamp(3rem, 4vw, 5rem);
+    font-family: Reckless;
+    font-weight: 300;
+}
+#section-6 button {
+    background-color: white;
+    color: black;
+}
+
+#section-7 {
+    background-color: #9F6429;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid black;
+}
+#section-7 .section7-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem 1.5rem;
+    text-transform: uppercase;
+}
+#section-7 .section7-text h1 {
+    text-align: center;
+    font-family: Midnight;
+    font-size: 4rem;
+    line-height: 1;
+}
+#section-7 .section7-text p{
+    font-family: Roboto;
+    font-size: 0.9rem;
+}
+#section-7 .container {
+    background-color: rgb(255, 203, 150);
+    margin: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid black;
+    position: relative;
+}
+#section-7 .container .container-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: black;
+    padding: 1rem 1.5rem;
+    gap: 0.8rem;
+}
+.container .btn-1{
+    background-color: #f09f54;
+}
+.container-content h1 {
+    font-size: 2.8rem;
+    font-weight: 300;
+    font-family: Reckless;
+}
+.container-content p{
+    font-size: 1.1rem;
+    text-align: center;
+    font-family: Figtree;
+}
+.container .btm-btn {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+#section-7 .container img {
+    width: 100%;
+    margin-top: -2.5rem;
+    padding-right: 3.5rem;
+}
+
+#section-8 {
+    padding: 1rem 1.5rem;
+}
+#section-8 .btn-1 {
+    width: fit-content;
+    background-color: #ffb500;
+}
+#section-8 .section8-text {
+    padding: 4rem 0;
+}
+#section-8 .section8-text h1{
+    font-size: 1.9rem;
+    font-family: Reckless;
+    font-weight: 300;
+}
+.card3-container {
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+}
+.card3-container::-webkit-scrollbar {
+    display: none;
+}
+.card3 {
+    flex-shrink: 0;
+    width: 80%;
+    border-radius: 1.5rem;
+    border: 1px solid black;
+    overflow: hidden;
+}
+.card3-top {
+    background-color: #2A2857;
+    position: relative;
+    height: 80%;
+}
+.card3-top img {
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+}
+.card3-top button {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    text-transform: uppercase;
+    font-family: Midnight;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    padding: 0.1rem 0.3rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+}
+.card3-btm {
+    border-top: 1px solid black;
+    background-color: #C0DBFF;
+    padding: 1.5rem 1rem;
+    height: 20%;
+    display: flex;
+    align-items: center;
+}
+.card3-btm h1 {
+    font-family: Roboto;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+#section-8 .btm{
+    text-align: center;
+    padding: 4rem 0;
+}
+
+#section-9 {
+    width: 100%;
+    display: flex;
+    height: 120vh;
+    flex-direction: column;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+#section-9 img {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    object-position: 85%;
+}
+#section-9 div {
+    height: 40%;
+    background-color: #F26412;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1rem 2rem;
+}
+#section-9 div h1 {
+    text-align: center;
+    font-size: clamp(3rem, 4vw, 5rem);
+    font-family: Reckless;
+    font-weight: 300;
+}
+#section-9 button {
+    background-color: white;
+    color: black;
+}
+
+#section-10 {
+    background-color: #C0DBFF;
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+#section-10> h1 {
+    font-family: Midnight;
+    font-weight: 500;
+}
+#section-10 .section10-text h1 {
+    font-family: Reckless;
+    font-size: 1.9rem;
+    font-weight: 300;
+    opacity: 0.8;
+}
+#section-10 input {
+    padding: 1.2rem 2rem;
+    border-radius: 0.5rem;
+    border: 1px solid black;
+    font-size: 1.1rem;
+    font-family: Figtree;
+    margin-top: 1rem;
+}
+.social-icons {
+    display: flex;
+    justify-content: start;
+    gap: 1rem;
+    padding: 1.5rem 0;
+}
+.social-icons .icon {
+    width: 3rem;
+    height: 3rem;
+    border: 1px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.social-icons .icon i {
+    font-size: 2rem;
+}
+.accordion-box {
+    background-color: #2A2857;
+    color: white;
+    border-radius: 0.5rem;
+}
+.accordion-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgb(177, 177, 177);
+}
+.accordion-item h1 {
+    font-family: Reckless;
+    font-size: 1.9rem;
+    font-weight: 300;
+}
+.accordion-item .btm-arrow {
+    background-color: #C0DBFF;
+    color: black;
+    border-radius: 50%;
+    width: 1.8rem;
+    height: 1.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.accordion-item i {
+    font-size: 1.5rem;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #C0DBFF;
+}
+footer .logo img {
+    width: 12rem;
+}
+footer .footer-img img {
+    height: 40vh;
+    width: 100%;
+    object-fit: cover;
+}
+footer .footer-text-box {
+    text-align: center;
+    padding-bottom: 1.5rem;
+}
+footer .footer-text{
+    font-family: Roboto;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+@media (min-width: 768px) {
+    nav {
+        padding: 0.7rem 1rem;
+    }
+    nav .nav-part-2 {
+        width: 15%;
+    }
+    .card-top, .card-btm {
+        width: 80%;
+    }
+
+    #section-2 .card {
+        width: 45%;
+    }
+    .card-top {
+        width: 100%;
+    }
+    .card-btm {
+        width: 100%;
+    }
+
+    .section2-text h1 {
+        width: 55%;
+    }
+
+    .section5-text h1 {
+        display: none;
+    }
+
+    #section-6 div{
+        padding: 1rem 13rem;
+    }
+
+    #section-8 .card3 {
+        width: 40%;
+    }
+}
+
+@media (min-width: 1024px) {
+    nav {
+        padding: 0.8rem 1rem;
+    }
+    nav i{
+        display: none;
+    }
+    nav .nav-part-1 {
+        display: flex;
+    gap: 1.8rem;
+    font-size: 1.2rem;
+    font-weight: 300;
+    width: 33%;
+    }
+    .nav-part-1 h3 {
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+nav .nav-part-2 {
+    width: 10%;
+    height: auto;
+}
+nav .nav-part-3 {
+    display: flex;
+    gap: 1.8rem;
+    align-items: center;
+    justify-content: end;
+    font-size: 0.7rem;
+    width: 50%;
+}
+    nav .nav-part-3 h3{
+        font-size: 0.8rem;
+        display: block;
+        white-space: nowrap;
+    }
+
+    #section-1 .content{
+        padding: 2.4rem 2.5rem;
+        text-align: start;
+    }
+    #section-1 .content h1 {
+        max-width: 40vw;
+    }
+    #section-1 p {
+        max-width: 48vw;
+    }
+    #section-1 button {
+        width: fit-content;
+        padding: 0.9rem 3.5rem;
+    }
+
+    #section-2 .card {
+        width: 23%;
+    }
+    .card-top {
+        width: 100%;
+    }
+    .card-btm {
+        width: 100%;
+    }
+    .section2-text h1 {
+        width: 55%;
+        margin-bottom: 8rem;
+    }
+    #section-2 .btn-1 {
+        display: block;
+        margin: 0 auto;
+    }
+    .btn-1 {
+        font-size: 3.2rem;
+    }
+    .card-container {
+        margin-top: 1rem;
+    }
+
+    #section-3 {
+        padding: 0 15rem;
+    }
+    #section-3 input {
+        width: fit-content;
+    }
+
+    #section-4 .btn-1 {
+        font-size: 3.4rem;
+    }
+    #section-4 .title {
+    max-width: 60%;
+        font-size: 10.5rem;
+        line-height: 1;
+    }
+    .section4-text{
+        width: 90%;
+    }
+    #section-4 button{
+        width: fit-content;
+    }
+
+    #section-5 .btn-1{
+        margin-left: 13rem;
+    }
+    .section5-text h1 {
+        display: block;
+        padding-left: 13rem;
+    }
+    #section-5 .card2 {
+        width: 17.6rem;
+        height: 60vh;
+    }
+
+    #section-6 {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        height: 100vh;
+    }
+    #section-6 img, #section-6 div {
+        height: 100%;
+        width: 50%;
+    }
+    #section-6 div {
+        padding: 4rem;
+    }
+    #section-6 div h1 {
+        text-align: start;
+        font-size: 5.5rem;
+    }
+
+    #section-7 .section7-text h1 {
+        font-size: 5rem;
+    }
+    #section-7 .container {
+        display: flex;
+    }
+    #section-7 .container .container-content {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+    .container-content p{
+        text-align: start;
+    }
+    
+    #section-7 .container img {
+        width: 60%;
+    }
+
+    #section-8 .btn-1 {
+        margin-left: 13rem;
+    }
+    #section-8 .section8-text {
+        padding-left: 13rem;
+    }
+    #section-8 .section8-text h1 {
+        font-size: 3.8rem;
+    }
+    #section-8 .card3 {
+        width: 23%;
+    }
+
+    #section-9 {
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    position: relative;
+}
+#section-9 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+#section-9 div {
+    position: absolute;
+    top: 50%;
+    left: 2rem;
+    transform: translateY(-50%);
+    height: 85%;
+    width: 30%;
+    background-color: #F26412;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    border: 1px solid black;
+}
+#section-9 button {
+    width: fit-content;
+    padding: 1rem 5rem;
+}
+
+#section-10 input {
+    width: 40%;
+}
+#section-10 button {
+    width: fit-content;
+    padding: 1rem 5rem;
+}
+
+}
+
+@media (min-width: 1440px) {
+    nav {
+        padding: 0.7rem 1rem;
+    }
+
+    nav .nav-part-1 {
+        width: 33%;
+    }
+    nav .nav-part-2 {
+        width: 8%;
+        height: auto;
+    }
+    nav .nav-part-3 {
+        width: 33%;
+    }
+    nav .nav-part-3 svg {
+        width: 30px;
+    }
+
+    #section-1 {
+        background: url('https://www.twoleavestea.com/cdn/shop/files/AlpineBerry.webp?v=1774284236&width=1280');
+        background-size: cover;
+        background-position: center;
+    }
+    #section-1 .content h1 {
+        max-width: 30vw;
+        font-size: 5.2rem;
+    }
+    #section-1 .content p{
+        font-size: 1.1rem;
+        max-width: 33vw;
+    }
+}
